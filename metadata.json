@@ -1,0 +1,6 @@
+{
+  "name": "Fly Fitness",
+  "description": "A premium 3D landing page concept for Fly Fitness, featuring glassmorphism, WebGL backgrounds, and scroll animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
